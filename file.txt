@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sabor - Tu Durum en Montornès del Vallès</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1>Sabor</h1>
+    <nav>
+        <a href="#menu">Menú</a>
+        <a href="#origenes">Orígenes</a>
+        <a href="#registro">Registro</a>
+
+        <div id="carritoIcono">
+            🛒 <span id="carritoCantidad">0</span>
+        </div>
+    </nav>
+</header>
+
+<div id="carrito" class="carrito-oculto">
+    <h2>Carrito</h2>
+    <ul id="listaCarrito"></ul>
+    <p class="total">Total: <span id="totalCarrito">0</span> €</p>
+    <button id="cerrarCarrito">Cerrar</button>
+</div>
+
+<main>
+
+<section id="menu" class="card">
+    <h2>Menú</h2>
+
+    <div class="productos">
+
+        <div class="producto">
+            <img src="[images.unsplash.com](https://images.unsplash.com/photo-1604909052743-94e78b827f67?q=80&w=800)" alt="Durum pollo">
+            <h3>Durum de Pollo</h3>
+            <p>6.50 €</p>
+            <button onclick="agregarCarrito('Durum de Pollo', 6.50)">Añadir</button>
+        </div>
+
+        <div class="producto">
+            <img src="[images.unsplash.com](https://images.unsplash.com/photo-1625938145834-e3ab1e57ad5a?q=80&w=800)" alt="Durum ternera">
+            <h3>Durum de Ternera</h3>
+            <p>7.00 €</p>
+            <button onclick="agregarCarrito('Durum de Ternera', 7.00)">Añadir</button>
+        </div>
+
+        <div class="producto">
+            <img src="[images.unsplash.com](https://images.unsplash.com/photo-1618933971326-c0632a3d9c73?q=80&w=800)" alt="Durum mixto">
+            <h3>Durum Mixto</h3>
+            <p>7.50 €</p>
+            <button onclick="agregarCarrito('Durum Mixto', 7.50)">Añadir</button>
+        </div>
+
+        <div class="producto">
+            <img src="[images.unsplash.com](https://images.unsplash.com/photo-1616951849649-4371dc497939?q=80&w=800)" alt="Falafel">
+            <h3>Falafel</h3>
+            <p>6.00 €</p>
+            <button onclick="agregarCarrito('Falafel', 6.00)">Añadir</button>
+        </div>
+
+    </div>
+</section>
+
+<section id="origenes" class="card">
+    <h2>Orígenes</h2>
+    <p>
+        Sabor nació en Montornès del Vallès como un pequeño proyecto familiar dedicado
+        a ofrecer el durum más auténtico posible. Nuestra misión siempre ha sido mantener
+        la calidad, el sabor y el trato cercano.
+    </p>
+</section>
+
+<section id="registro" class="card">
+    <h2>Regístrate y gana puntos</h2>
+
+    <form id="registroForm">
+        <label>Nombre:
+            <input type="text" id="nombre" required>
+        </label>
+
+        <label>Email:
+            <input type="email" id="email" required>
+        </label>
+
+        <label>Contraseña:
+            <input type="password" id="password" required>
+        </label>
+
+        <button type="submit">Crear cuenta</button>
+
+        <p id="mensajeRegistro" class="msg"></p>
+    </form>
+</section>
+
+</main>
+
+<footer>
+    <p>Sabor • Montornès del Vallès • 2026</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
